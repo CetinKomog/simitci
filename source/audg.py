@@ -59,7 +59,7 @@ G.sub2=[['Galata\'da akşam','Evening in Galata'],['Kale\'de karlı sabah','Snow
     bl(g,ringSpr(0),top.x,top.y,PS*1.16);
     if(T<.6)dTap(g,X,Y-80,T/.6);if(T>2.1)dSpark(g,X,Y-22*PS,Math.min(1,(T-2.1)/.8))}})}}
 G.seedOff=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,1,2,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,1,2,0,1,0,0,1,2,0,0,0,0,3,3,0,0,0,2,0,1,1,0,0,0,0,0,0,0,0,2,0,1,1,3,0,0,1,0,2,0,2,0];
-G.aud={id:'kid',kid:1,hint:6,brk:1,gate:1,album:1,noLose:1};
+G.aud={id:'kid',kid:1,hint:6,brk:1,gate:1,album:1,noLose:1};G.adcfg={inter:true,interFrom:10,interEvery:4,interGapS:150};
 G.hint=()=>{const n=poles.length,t0=performance.now(),pt=(a,b)=>({a:{x:px[a],y:py[a]-34},b:{x:px[b],y:py[b]-34}});
   const base=poles.map(p=>({s:p.s.map(i=>({t:i.t})),thick:p.thick,sis:p.sis})),c=[];
   for(let a=0;a<n;a++)for(let b=0;b<n;b++){if(!canMove(a,b))continue;const A=poles[a];if(!poles[b].s.length&&topRun(A)===A.s.length)continue;c.push([a,b,poles[b].s.length?0:1])}
