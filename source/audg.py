@@ -97,7 +97,13 @@ body.big #toast{font-size:18px}
 .aud-kid .btn{min-height:62px;font-size:22px;border-radius:22px}
 .aud-kid #bLang,.aud-kid #bVib,.aud-kid #bMus{display:none}
 .aud-kid .side{width:72px}
-.aud-kid #hud button{min-width:52px;min-height:52px}
+#hud{height:auto!important;top:8px!important;padding:0 8px!important;gap:6px!important;font-size:var(--hf,16px)!important;align-items:center}
+#hud .pill{flex:0 0 auto;height:2.55em;min-width:2.55em;padding:0 .8em;font-size:1em!important;border-radius:1.3em;gap:.4em;line-height:1;justify-content:center}
+#hud #home,#hud #mute,#hud #undo{width:2.55em;padding:0}
+#hud .sp{flex:1 1 0!important;min-width:0}
+#hud .coin{width:1.1em;height:1.1em;flex:0 0 auto}
+#hud #lvl{letter-spacing:.01em}
+.aud-kid #hud{--hf:17.5px}
 '''
 SFXP={'inecek-var':[("ctx=cv.getContext('2d')","ctx=cv.getContext('2d',{alpha:false})"),("snd(140,.18,'sawtooth',.06)","SFX.err();JU.shake(5)"),("snd(620,.07,'triangle',.12,1.4)","SFX.tap();SFX.whoosh()"),("snd(480+f.b.filled*70,.06,'triangle',.11)","SFX.place()"),("snd(220,.5,'sawtooth',.07,.5)","SFX.lose()"),("snd(700,.1,'triangle',.1,1.5)","SFX.power()")],
  'cay-ocagi':[("ctx=cv.getContext('2d')","ctx=cv.getContext('2d',{alpha:false})"),("snd(140,.16,'sawtooth',.05)","SFX.err();JU.shake(5)"),("snd(520,.08,'triangle',.1,1.5)","SFX.tap();SFX.whoosh()"),("snd(300+Math.random()*80,.12,'triangle',.05,1.6)","SFX.pour()"),("snd(220,.5,'sawtooth',.07,.5)","SFX.lose()"),("snd(700,.1,'triangle',.1,1.5)","SFX.power()")],
