@@ -1,6 +1,6 @@
 {
   "name": "simitci-app",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Simitçi Android wrapper (Capacitor)",
   "scripts": {
     "www": "node scripts/prepare-www.mjs",
